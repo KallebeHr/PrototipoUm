@@ -5,9 +5,9 @@
 
   const cards = computed(() => (c.audience?.cards || []).map(card => {
     let href = card.primary.href
-    // Sem questionário ativo, o caminho do cliente cai no formulário de contato.
+
     if (href === '/ajuda' && !quizAvailable()) href = card.primary.fallbackHref || '#contato'
-    // Sem produtos ativos, o caminho do advogado não aponta para uma vitrine vazia.
+
     if (href === '#produtos' && visibleProducts('site').length === 0) href = '#contato'
     return { ...card, primaryHref: href, whatsapp: whatsappUrl(card.secondary.message) }
   }))
