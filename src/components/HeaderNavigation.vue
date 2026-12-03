@@ -205,7 +205,7 @@ onUnmounted(() => {
 
             <span class="mobile-brand-text">
               {{ c.brand.shortName }}
-              <small>E ADVOGADOS ASSOCIADOS</small>
+              <small>ADVOCACIA CRIMINAL</small>
             </span>
           </a>
 
@@ -294,7 +294,7 @@ onUnmounted(() => {
             <span class="brand-name">
               {{ c.brand.shortName }}
             </span>
-            <small>E ADVOGADOS ASSOCIADOS</small>
+            <small>ADVOCACIA CRIMINAL</small>
           </span> 
         </a>
 
