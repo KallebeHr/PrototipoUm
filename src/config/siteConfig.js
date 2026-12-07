@@ -523,6 +523,14 @@ export const siteConfig = reactive({
 
   team: [
     {
+  name: 'Gustavo Bitencourt',
+  role: 'Advogado | Sócio',
+  description: 'Advogado e sócio da GBA Advogados. OAB/ES 44.339. Atuação em Direito Empresarial e Imobiliário, com presença em Guarapari/ES e Joinville/SC.',
+  photo: '/IMGADV/8.jpg',
+  instagram: 'https://www.instagram.com/gba_advogados/',
+  linkedin: '',
+},
+    {
       name: 'Gustavo Guêdes',
       role: 'Advogado',
       description: 'Advogado da GBA Advogados. OAB/SC 35.641. Atuação em Direito Imobiliário, Inventários e Planejamento Patrimonial e Direito Empresarial e Patrimonial.',
@@ -538,7 +546,7 @@ export const siteConfig = reactive({
     title: 'GBA Advogados | Guarapari/ES e Joinville/SC',
     description: 'GBA Advogados. Direito Imobiliário, Inventários e Planejamento Patrimonial e Direito Empresarial e Patrimonial em Guarapari/ES e Joinville/SC. WhatsApp: +55 (47) 99917-8036.',
     siteUrl: '',
-    ogImage: '/og-image.jpg',
+    ogImage: '/og.png',
     ogImageAlt: 'GBA Advogados',
   },
 
